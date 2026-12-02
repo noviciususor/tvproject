@@ -8,31 +8,31 @@
 #EXTGRP:ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS
 
 # SOURCE: https://github.com/iptv-org/iptv/blob/master/streams/ru_televizor24.m3u
-#EXTINF:-1 tvg-id="ChannelOne.ru@SD" tvg-name="Первый канал (Москва)" tvg-logo="https://raw.githubusercontent.com/naggdd/iptv/master/logos/perviy.png" group-title="ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS", Первый канал (Москва)
+#EXTINF:-1 tvg-id="ChannelOne.ru@SD" tvg-name="Первый канал (Москва)" tvg-logo="https://raw.githubusercontent.com/naggdd/iptv/master/logos/perviy.png" group-title="ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS" http-user-agent="Mozilla/5.0" http-referer="https://televizor24tochka.ru/", Первый канал (Москва)
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://streaming.televizor-24-tochka.ru/live/4.m3u8
 
 # SOURCE: https://github.com/iptv-org/iptv/blob/master/streams/ru_televizor24.m3u
-#EXTINF:-1 tvg-id="Russia1.ru@HD" tvg-name="Россия 1 (Москва)" tvg-logo="https://raw.githubusercontent.com/naggdd/iptv/master/logos/rossiya_1.png" group-title="ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS", Россия 1 (Москва)
+#EXTINF:-1 tvg-id="Russia1.ru@HD" tvg-name="Россия 1 (Москва)" tvg-logo="https://raw.githubusercontent.com/naggdd/iptv/master/logos/rossiya_1.png" group-title="ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS" http-user-agent="Mozilla/5.0" http-referer="https://televizor24tochka.ru/", Россия 1 (Москва)
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://streaming.televizor-24-tochka.ru/live/5.m3u8
 
 # SOURCE: https://github.com/iptv-org/iptv/blob/master/streams/ru_televizor24.m3u
-#EXTINF:-1 tvg-id="NTV.ru@SD" tvg-name="НТВ" tvg-logo="https://raw.githubusercontent.com/naggdd/iptv/master/logos/ntv.png" group-title="ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS", НТВ
+#EXTINF:-1 tvg-id="NTV.ru@SD" tvg-name="НТВ" tvg-logo="https://raw.githubusercontent.com/naggdd/iptv/master/logos/ntv.png" group-title="ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS" http-user-agent="Mozilla/5.0" http-referer="https://televizor24tochka.ru/", НТВ
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://streaming.televizor-24-tochka.ru/live/7.m3u8
 
 # SOURCE: https://github.com/iptv-org/iptv/blob/master/streams/ru_televizor24.m3u
-#EXTINF:-1 tvg-id="STS.ru@SD" tvg-name="СТС" tvg-logo="https://raw.githubusercontent.com/naggdd/iptv/master/logos/sts.png" group-title="ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS", СТС
+#EXTINF:-1 tvg-id="STS.ru@SD" tvg-name="СТС" tvg-logo="https://raw.githubusercontent.com/naggdd/iptv/master/logos/sts.png" group-title="ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS" http-user-agent="Mozilla/5.0" http-referer="https://televizor24tochka.ru/", СТС
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://streaming.televizor-24-tochka.ru/live/16.m3u8
 
 # SOURCE: https://github.com/iptv-org/iptv/blob/master/streams/ru_televizor24.m3u
-#EXTINF:-1 tvg-id="Zvezda.ru@SD" tvg-name="Звезда" tvg-logo="https://raw.githubusercontent.com/naggdd/iptv/master/logos/zvezda.png" group-title="ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS", Звезда
+#EXTINF:-1 tvg-id="Zvezda.ru@SD" tvg-name="Звезда" tvg-logo="https://raw.githubusercontent.com/naggdd/iptv/master/logos/zvezda.png" group-title="ΒΑΣΙΚΑ ΚΑΝΑΛΙΑ - BASIC CHANNELS" http-user-agent="Mozilla/5.0" http-referer="https://televizor24tochka.ru/", Звезда
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://streaming.televizor-24-tochka.ru/live/21.m3u8
